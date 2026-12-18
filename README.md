@@ -1,4 +1,4 @@
-﻿# PEPPY Blood Overdrive
+# PEPPY Blood Overdrive
 
 A VST3 and standalone overdrive effect for Windows x64, modelled after the classic FL Studio Fruity Blood Overdrive sound and control layout. Part of the PEPPY plugin family.
 
@@ -22,7 +22,9 @@ Get the latest Windows x64 build from the [Releases](https://github.com/IonlyDJo
 - **POST FILTER** smooths the output.
 - **POST GAIN** sets the output level.
 
-Drag a knob vertically to change it. Double-click keeps the value; right-click a knob for Reset. Drag the background for theme variants.
+Drag a knob vertically to change it. Double-click keeps the value; right-click a knob for Reset. Right-click the background for themes, the background picture (PEPPY logo or the original lightning bolt) and **Check for updates**.
+
+The plug-in checks this repository for a newer release once per session, when its window first opens.
 
 ## Compatibility
 
